@@ -78,7 +78,7 @@
             <img src="https://avatars2.githubusercontent.com/u/116322650" width="100px;" alt="ResearchForumOnline"/>
         </a>
         <br />
-        <a href="https://github.com/ResearchForumOnline">ResearchForumOnline</a>
+        <a href="https://github.com/ResearchForumOnline">Shafaet Brady Hussain</a>
     </td>
   </tr>
   <tr>
