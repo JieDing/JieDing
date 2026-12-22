@@ -67,18 +67,18 @@
         <a href="https://github.com/utk2103">Utkarsh Upadhyay </a>
     </td>
     <td align="center">
-        <a href="https://github.com/songjiayang">
-            <img src="https://avatars2.githubusercontent.com/u/1459834" width="100px;" alt="songjiayang"/>
-        </a>
-        <br />
-        <a href="https://github.com/songjiayang"> songjiayang</a>
-    </td>
-    <td align="center">
         <a href="https://github.com/ResearchForumOnline">
             <img src="https://avatars2.githubusercontent.com/u/116322650" width="100px;" alt="ResearchForumOnline"/>
         </a>
         <br />
         <a href="https://github.com/ResearchForumOnline">Shaf Brady</a>
+    </td>
+    <td align="center">
+        <a href="https://github.com/songjiayang">
+            <img src="https://avatars2.githubusercontent.com/u/1459834" width="100px;" alt="songjiayang"/>
+        </a>
+        <br />
+        <a href="https://github.com/songjiayang"> songjiayang</a>
     </td>
   </tr>
   <tr>
